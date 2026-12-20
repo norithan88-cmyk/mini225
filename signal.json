@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T13:45:07.005782+00:00",
+  "generated_at_utc": "2026-12-20T17:56:27.714336+00:00",
   "pair": "日経225先物（NIY=F、CME円建て、ミニ225の代理指標）",
   "latest_price": 61465.0,
   "variants": {
@@ -36,9 +36,9 @@
           "label": "4時間足",
           "position_sigma": 0.65,
           "momentum": "FLAT",
-          "mid": 60797.1,
-          "upper": 62865.7,
-          "lower": 58728.5
+          "mid": 60797.5,
+          "upper": 62863.2,
+          "lower": 58731.7
         }
       ]
     },
@@ -73,11 +73,11 @@
         {
           "key": "d1",
           "label": "日足",
-          "position_sigma": 1.41,
+          "position_sigma": 1.4,
           "momentum": "UP",
-          "mid": 59044.3,
-          "upper": 62534.3,
-          "lower": 55554.3
+          "mid": 59037.9,
+          "upper": 62517.5,
+          "lower": 55558.4
         }
       ]
     }
