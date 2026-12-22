@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-22T08:44:34.839130+00:00",
+  "generated_at_utc": "2026-12-22T16:10:33.363346+00:00",
   "pair": "日経225先物（NIY=F、CME円建て、ミニ225の代理指標）",
-  "latest_price": 60785.0,
+  "latest_price": 60630.0,
   "variants": {
     "freq": {
       "key": "freq",
       "label": "頻度重視版（1時間・4時間一致＋5分反発）",
       "backtest_note": "70日間・42件・勝率85.7%・PF3.89・月18件ペース（BUY17件PF7.07／SELL25件PF3.18）",
-      "latest_price": 60785.0,
+      "latest_price": 60630.0,
       "signal": {
         "bias": "WAIT",
         "bias_label": "方向感なし",
@@ -25,20 +25,20 @@
         {
           "key": "h1",
           "label": "1時間足",
-          "position_sigma": -1.3,
+          "position_sigma": -0.08,
           "momentum": "FLAT",
-          "mid": 61178.9,
-          "upper": 61784.9,
-          "lower": 60572.8
+          "mid": 60652.2,
+          "upper": 61242.7,
+          "lower": 60061.7
         },
         {
           "key": "h4",
           "label": "4時間足",
-          "position_sigma": -1.65,
-          "momentum": "DOWN",
-          "mid": 61320.8,
-          "upper": 61972.1,
-          "lower": 60669.5
+          "position_sigma": -1.22,
+          "momentum": "FLAT",
+          "mid": 61116.6,
+          "upper": 61913.6,
+          "lower": 60319.7
         }
       ]
     },
@@ -46,7 +46,7 @@
       "key": "long",
       "label": "長期検証版（4時間・日足一致＋1時間反発）",
       "backtest_note": "2年間・52件・勝率73.1%・PF2.71・月2.1件ペース（BUY30件PF2.12／SELL22件PF3.90）",
-      "latest_price": 60785.0,
+      "latest_price": 60630.0,
       "signal": {
         "bias": "WAIT",
         "bias_label": "方向感なし",
@@ -64,20 +64,20 @@
         {
           "key": "h4",
           "label": "4時間足",
-          "position_sigma": -1.57,
-          "momentum": "DOWN",
-          "mid": 61261.7,
-          "upper": 61868.2,
-          "lower": 60655.2
+          "position_sigma": -0.75,
+          "momentum": "FLAT",
+          "mid": 60966.9,
+          "upper": 61869.1,
+          "lower": 60064.7
         },
         {
           "key": "d1",
           "label": "日足",
-          "position_sigma": 0.5,
+          "position_sigma": 0.44,
           "momentum": "FLAT",
-          "mid": 59806.5,
-          "upper": 63738.0,
-          "lower": 55874.9
+          "mid": 59778.3,
+          "upper": 63686.4,
+          "lower": 55870.1
         }
       ]
     }
