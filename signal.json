@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-23T07:38:32.207515+00:00",
+  "generated_at_utc": "2026-12-23T15:10:24.888760+00:00",
   "pair": "日経225先物（NIY=F、CME円建て、ミニ225の代理指標）",
-  "latest_price": 60615.0,
+  "latest_price": 60555.0,
   "variants": {
     "freq": {
       "key": "freq",
       "label": "頻度重視版（1時間・4時間一致＋5分反発）",
       "backtest_note": "70日間・42件・勝率85.7%・PF3.89・月18件ペース（BUY17件PF7.07／SELL25件PF3.18）",
-      "latest_price": 60615.0,
+      "latest_price": 60555.0,
       "signal": {
         "bias": "WAIT",
         "bias_label": "方向感なし",
@@ -25,20 +25,20 @@
         {
           "key": "h1",
           "label": "1時間足",
-          "position_sigma": 0.26,
+          "position_sigma": 0.46,
           "momentum": "FLAT",
-          "mid": 60564.9,
-          "upper": 60956.9,
-          "lower": 60172.9
+          "mid": 60510.9,
+          "upper": 60702.4,
+          "lower": 60319.4
         },
         {
           "key": "h4",
           "label": "4時間足",
-          "position_sigma": -0.63,
+          "position_sigma": -0.44,
           "momentum": "FLAT",
-          "mid": 60899.8,
-          "upper": 61803.2,
-          "lower": 59996.5
+          "mid": 60762.2,
+          "upper": 61699.3,
+          "lower": 59825.1
         }
       ]
     },
@@ -46,7 +46,7 @@
       "key": "long",
       "label": "長期検証版（4時間・日足一致＋1時間反発）",
       "backtest_note": "2年間・52件・勝率73.1%・PF2.71・月2.1件ペース（BUY30件PF2.12／SELL22件PF3.90）",
-      "latest_price": 60615.0,
+      "latest_price": 60555.0,
       "signal": {
         "bias": "WAIT",
         "bias_label": "方向感なし",
@@ -64,20 +64,20 @@
         {
           "key": "h4",
           "label": "4時間足",
-          "position_sigma": -0.28,
+          "position_sigma": -0.2,
           "momentum": "FLAT",
-          "mid": 60728.3,
-          "upper": 61526.8,
-          "lower": 59929.7
+          "mid": 60609.0,
+          "upper": 61143.8,
+          "lower": 60074.2
         },
         {
           "key": "d1",
           "label": "日足",
-          "position_sigma": 0.29,
+          "position_sigma": 0.27,
           "momentum": "FLAT",
-          "mid": 60036.4,
-          "upper": 63976.7,
-          "lower": 56096.0
+          "mid": 60025.5,
+          "upper": 63957.6,
+          "lower": 56093.3
         }
       ]
     }
