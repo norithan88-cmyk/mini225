@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T06:44:26.199092+00:00",
+  "generated_at_utc": "2026-12-24T14:23:35.211070+00:00",
   "pair": "日経225先物（NIY=F、CME円建て、ミニ225の代理指標）",
   "latest_price": 60680.0,
   "variants": {
@@ -27,18 +27,18 @@
           "label": "1時間足",
           "position_sigma": -0.4,
           "momentum": "FLAT",
-          "mid": 60768.8,
-          "upper": 61212.1,
-          "lower": 60325.5
+          "mid": 60767.5,
+          "upper": 61207.9,
+          "lower": 60327.1
         },
         {
           "key": "h4",
           "label": "4時間足",
           "position_sigma": -0.04,
           "momentum": "FLAT",
-          "mid": 60693.3,
-          "upper": 61355.0,
-          "lower": 60031.6
+          "mid": 60691.7,
+          "upper": 61351.8,
+          "lower": 60031.5
         }
       ]
     },
@@ -64,20 +64,20 @@
         {
           "key": "h4",
           "label": "4時間足",
-          "position_sigma": -0.03,
+          "position_sigma": -0.02,
           "momentum": "FLAT",
-          "mid": 60686.1,
-          "upper": 61073.4,
-          "lower": 60298.8
+          "mid": 60683.9,
+          "upper": 61065.5,
+          "lower": 60302.3
         },
         {
           "key": "d1",
           "label": "日足",
-          "position_sigma": 0.19,
+          "position_sigma": 0.31,
           "momentum": "FLAT",
-          "mid": 60362.7,
-          "upper": 64366.1,
-          "lower": 56359.3
+          "mid": 60417.3,
+          "upper": 64460.7,
+          "lower": 56373.8
         }
       ]
     }
